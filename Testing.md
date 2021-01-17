@@ -6,4 +6,4 @@
 ## Via Script
 
 1. Build it.
-2. Run [test.ps1](../blob/master/test.ps1).
+2. Run [test.ps1](../blob/master/test.ps1)
