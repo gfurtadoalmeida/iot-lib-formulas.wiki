@@ -3,6 +3,7 @@
 * [Building](Building)
 * [Testing](Testing)
 * Functions
-  * [Thermistor](Thermistor)
-  * [Voltage Divider](Voltage-Divider)
+  * [ADC](ADC)
   * [Conversion](Conversion)
+  * [Voltage Divider](Voltage-Divider)
+  * [Thermistor](Thermistor)
