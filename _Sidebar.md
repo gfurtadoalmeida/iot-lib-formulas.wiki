@@ -1,5 +1,6 @@
 * [Home](Home)
 * [Installation](Installation)
+* [Choosing the Decimal Type](Choosing-the-Decimal-Type)
 * [Building](Building)
 * [Testing](Testing)
 * Functions
