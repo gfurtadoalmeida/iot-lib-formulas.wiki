@@ -1,4 +1,4 @@
-# volt_dividier.h
+# voltage_dividier.h
 
 ## References
 
