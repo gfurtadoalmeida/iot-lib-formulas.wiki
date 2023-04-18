@@ -5,6 +5,6 @@
 * [Testing](Testing)
 * Functions
   * [ADC](ADC)
-  * [Conversion](Conversion)
+  * [Temperature](Temperature)
   * [Voltage Divider](Voltage-Divider)
   * [Thermistor](Thermistor)
