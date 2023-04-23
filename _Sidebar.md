@@ -6,5 +6,5 @@
 * Functions
   * [ADC](ADC)
   * [Temperature](Temperature)
-  * [Voltage Divider](Voltage-Divider)
   * [Thermistor](Thermistor)
+  * [Voltage Divider](Voltage-Divider)
